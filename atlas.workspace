@@ -1,0 +1,531 @@
+{
+  "deps": "_deps",
+  "overrides": "",
+  "plugins": "",
+  "resolver": "SemVer",
+  "graph": {
+    "nodes": [
+      {
+        "pkg": {
+          "projectName": "lazy_k_nim",
+          "u": "file://D:\\home\\vert2air\\workspace\\deploy_test\\lazy_k_nim"
+        },
+        "versions": [
+          {
+            "version": "#head",
+            "commit": "",
+            "req": 2,
+            "v": 0
+          }
+        ],
+        "active": true,
+        "isRoot": true,
+        "isTopLevel": true,
+        "status": 0,
+        "activeVersion": 0,
+        "ondisk": "D:\\home\\vert2air\\workspace\\deploy_test\\lazy_k_nim"
+      },
+      {
+        "pkg": {
+          "projectName": "patty",
+          "u": "https://github.com/andreaferretti/patty"
+        },
+        "versions": [
+          {
+            "version": "0.3.5",
+            "commit": "31bb61b990b8b3bae1cba2f353fb978448942318",
+            "req": 3,
+            "v": 1
+          },
+          {
+            "version": "0.3.5",
+            "commit": "46b5d185c9697e54ac827ead0b74394911918b69",
+            "req": 3,
+            "v": 2
+          },
+          {
+            "version": "0.3.4",
+            "commit": "4bed5b8c05ad9b46ac67d848b64c0d77e4dab190",
+            "req": 3,
+            "v": 3
+          },
+          {
+            "version": "0.3.3",
+            "commit": "1a89606b1873846669d35c70f2770aa797150670",
+            "req": 3,
+            "v": 4
+          },
+          {
+            "version": "0.3.2",
+            "commit": "af77d8f24817633c12e516de152460a2109a4748",
+            "req": 3,
+            "v": 5
+          },
+          {
+            "version": "0.3.1",
+            "commit": "51b6a4a52dd08063be7494da7e65589ec1f8a47f",
+            "req": 3,
+            "v": 6
+          },
+          {
+            "version": "0.3.0",
+            "commit": "0d53df194cd50f7d0a01271d5c97a9fdd751c458",
+            "req": 3,
+            "v": 7
+          },
+          {
+            "version": "0.2.1",
+            "commit": "abfd0224cffff9598d0eb70f4b65cf6c097f41e6",
+            "req": 3,
+            "v": 8
+          },
+          {
+            "version": "0.2.0",
+            "commit": "22db539273ff47b196d926e3873350ec5c7927ab",
+            "req": 3,
+            "v": 9
+          },
+          {
+            "version": "0.1.10",
+            "commit": "782265a20145bafdc2f41ce08dbcd6aa0a14def4",
+            "req": 3,
+            "v": 10
+          },
+          {
+            "version": "0.1.10",
+            "commit": "e59b44312de1d030aeb0276340a2f7cfa27dd047",
+            "req": 3,
+            "v": 11
+          },
+          {
+            "version": "0.1.9",
+            "commit": "d9a31e99241ef6784224cae154656ba2687fe084",
+            "req": 3,
+            "v": 12
+          },
+          {
+            "version": "0.1.8",
+            "commit": "6a3ae644d408f8359679f737cdfebdb6de41c390",
+            "req": 4,
+            "v": 13
+          },
+          {
+            "version": "0.1.7",
+            "commit": "2019860070f375d759047af4b5287796526297e7",
+            "req": 5,
+            "v": 14
+          },
+          {
+            "version": "0.1.6",
+            "commit": "7dfd161e6175752ca5053cde7443314f35225117",
+            "req": 5,
+            "v": 15
+          },
+          {
+            "version": "0.1.5",
+            "commit": "3bbcb3a51468f69af2cf4605e902c9bff29f480d",
+            "req": 5,
+            "v": 16
+          },
+          {
+            "version": "0.1.5",
+            "commit": "6b3b081ab7f7d8badaca6d00aa6f8fd4fd3fe7af",
+            "req": 5,
+            "v": 17
+          },
+          {
+            "version": "0.1.4",
+            "commit": "a80323097df4823e95323a07b34eb347c00835b3",
+            "req": 5,
+            "v": 18
+          },
+          {
+            "version": "0.1.4",
+            "commit": "af7048f0adcd094ce754d822110b9a636607f50e",
+            "req": 5,
+            "v": 19
+          },
+          {
+            "version": "0.1.3",
+            "commit": "3123d3642f5e03f1c8c9ca1dea1f1a10e0d3eefd",
+            "req": 5,
+            "v": 20
+          },
+          {
+            "version": "0.1.3",
+            "commit": "1e82aef6ed106b28ad10136256250e6656526d32",
+            "req": 5,
+            "v": 21
+          },
+          {
+            "version": "0.1.2",
+            "commit": "9d1882b4dc5a3076e688a829ba0cdfd054da33f7",
+            "req": 5,
+            "v": 22
+          },
+          {
+            "version": "0.1.2",
+            "commit": "b564cf33ad1a09d5ebe78ab4eda1a33578f2599a",
+            "req": 5,
+            "v": 23
+          },
+          {
+            "version": "0.1.1",
+            "commit": "bbc844cee685a5fb6a6fbabb411f5baf0f5a8dee",
+            "req": 5,
+            "v": 24
+          },
+          {
+            "version": "0.1.1",
+            "commit": "b0ed82baf06ce051aef0007a69046fd4d7c23705",
+            "req": 5,
+            "v": 25
+          },
+          {
+            "version": "0.1.0",
+            "commit": "b80483ff08853e1fddf294021de5182326aca507",
+            "req": 5,
+            "v": 26
+          }
+        ],
+        "active": true,
+        "isRoot": true,
+        "isTopLevel": false,
+        "status": 0,
+        "activeVersion": 3,
+        "ondisk": "D:\\home\\vert2air\\workspace\\deploy_test\\lazy_k_nim\\_deps\\patty"
+      },
+      {
+        "pkg": {
+          "projectName": "nimly",
+          "u": "https://github.com/loloicci/nimly"
+        },
+        "versions": [
+          {
+            "version": "0.7.0",
+            "commit": "fa3a01ed8d51d0381a447a20c84459b664a13d1c",
+            "req": 6,
+            "v": 27
+          },
+          {
+            "version": "0.7.0",
+            "commit": "92a63517cd1e26a530815971bcec9eb0aaee1ee9",
+            "req": 6,
+            "v": 28
+          },
+          {
+            "version": "0.6.1",
+            "commit": "38cfaebe00199a8622d527b7dd67b3e6a168cfe2",
+            "req": 7,
+            "v": 29
+          },
+          {
+            "version": "0.6.1",
+            "commit": "933a709f5dbd50ad87be010abedc6850dcbcbc47",
+            "req": 7,
+            "v": 30
+          },
+          {
+            "version": "0.6.0",
+            "commit": "a39beb7dc969b308e8737ff9efdc9fad7ad9c3ed",
+            "req": 7,
+            "v": 31
+          },
+          {
+            "version": "0.6.0",
+            "commit": "20a03cc7ad557e58b8446afdf570e32a7b435e06",
+            "req": 7,
+            "v": 32
+          },
+          {
+            "version": "0.5.1",
+            "commit": "4cc3ada51e5b69c6e33af316ead6c7099f2d7931",
+            "req": 7,
+            "v": 33
+          },
+          {
+            "version": "0.5.0",
+            "commit": "87e603f3e9c41f8dcb3c300869325af16e888834",
+            "req": 7,
+            "v": 34
+          },
+          {
+            "version": "0.4.2",
+            "commit": "2d5e2623534076a5dc8acedf334b14625db2e986",
+            "req": 7,
+            "v": 35
+          },
+          {
+            "version": "0.4.1",
+            "commit": "20c683c4f638dd7839e4344e7fe68cefb63cc85e",
+            "req": 7,
+            "v": 36
+          },
+          {
+            "version": "0.4.1",
+            "commit": "5fd594754a70ae5374415d5171d459f3618eb629",
+            "req": 7,
+            "v": 37
+          },
+          {
+            "version": "0.4.0",
+            "commit": "3ffcb368e6f7d8119adb263cfe70b30502f6ac82",
+            "req": 7,
+            "v": 38
+          },
+          {
+            "version": "0.4.0",
+            "commit": "be20805bde49b015bf6cb25b2c110850ce1ceff5",
+            "req": 7,
+            "v": 39
+          },
+          {
+            "version": "0.3.0",
+            "commit": "4123204149f6a79f62d29182cd8af2feb06efe59",
+            "req": 8,
+            "v": 40
+          },
+          {
+            "version": "0.3.0",
+            "commit": "3db0b8d155d095200a5d339dcc801779aa91b83b",
+            "req": 8,
+            "v": 41
+          },
+          {
+            "version": "0.2.1",
+            "commit": "1128e18dbcb268d4f78450fbbc67870c8bff014a",
+            "req": 9,
+            "v": 42
+          },
+          {
+            "version": "0.2.0",
+            "commit": "60de20bc2db73fe0860e202289c0df4f4fd0f033",
+            "req": 9,
+            "v": 43
+          },
+          {
+            "version": "0.1.0",
+            "commit": "885079bf1a37d21a07bb2b472b295ca74e6b0df6",
+            "req": 9,
+            "v": 44
+          }
+        ],
+        "active": true,
+        "isRoot": true,
+        "isTopLevel": false,
+        "status": 0,
+        "activeVersion": 17,
+        "ondisk": "D:\\home\\vert2air\\workspace\\deploy_test\\lazy_k_nim\\_deps\\nimly"
+      }
+    ],
+    "reqs": [
+      {
+        "deps": [],
+        "hasInstallHooks": false,
+        "srcDir": "",
+        "version": "",
+        "nimVersion": "",
+        "v": -1,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [],
+        "hasInstallHooks": false,
+        "srcDir": "",
+        "version": "",
+        "nimVersion": "",
+        "v": -1,
+        "status": 2,
+        "err": ""
+      },
+      {
+        "deps": [
+          [
+            {
+              "projectName": "patty",
+              "u": "https://github.com/andreaferretti/patty"
+            },
+            {
+              "a": {
+                "r": 5,
+                "v": "#head"
+              },
+              "b": {
+                "r": 0,
+                "v": ""
+              },
+              "isInterval": false
+            }
+          ],
+          [
+            {
+              "projectName": "nimly",
+              "u": "https://github.com/loloicci/nimly"
+            },
+            {
+              "a": {
+                "r": 5,
+                "v": "#head"
+              },
+              "b": {
+                "r": 0,
+                "v": ""
+              },
+              "isInterval": false
+            }
+          ]
+        ],
+        "hasInstallHooks": false,
+        "srcDir": "",
+        "version": "",
+        "nimVersion": "",
+        "v": 45,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [],
+        "hasInstallHooks": false,
+        "srcDir": "",
+        "version": "0.3.5",
+        "nimVersion": "0.14.0",
+        "v": 46,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [],
+        "hasInstallHooks": false,
+        "srcDir": "",
+        "version": "0.1.8",
+        "nimVersion": "0.11.2",
+        "v": 47,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [],
+        "hasInstallHooks": false,
+        "srcDir": "",
+        "version": "0.1.7",
+        "nimVersion": "",
+        "v": 48,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [
+          [
+            {
+              "projectName": "patty",
+              "u": "https://github.com/andreaferretti/patty"
+            },
+            {
+              "a": {
+                "r": 0,
+                "v": "0.3.3"
+              },
+              "b": {
+                "r": 0,
+                "v": ""
+              },
+              "isInterval": false
+            }
+          ]
+        ],
+        "hasInstallHooks": false,
+        "srcDir": "src",
+        "version": "0.7.0",
+        "nimVersion": "1.4.0",
+        "v": 49,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [
+          [
+            {
+              "projectName": "patty",
+              "u": "https://github.com/andreaferretti/patty"
+            },
+            {
+              "a": {
+                "r": 0,
+                "v": "0.3.3"
+              },
+              "b": {
+                "r": 0,
+                "v": ""
+              },
+              "isInterval": false
+            }
+          ]
+        ],
+        "hasInstallHooks": false,
+        "srcDir": "src",
+        "version": "0.6.1",
+        "nimVersion": "1.0.0",
+        "v": 50,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [
+          [
+            {
+              "projectName": "patty",
+              "u": "https://github.com/andreaferretti/patty"
+            },
+            {
+              "a": {
+                "r": 0,
+                "v": "0.3.3"
+              },
+              "b": {
+                "r": 0,
+                "v": ""
+              },
+              "isInterval": false
+            }
+          ]
+        ],
+        "hasInstallHooks": false,
+        "srcDir": "src",
+        "version": "0.3.0",
+        "nimVersion": "0.20.0",
+        "v": 51,
+        "status": 0,
+        "err": ""
+      },
+      {
+        "deps": [
+          [
+            {
+              "projectName": "patty",
+              "u": "https://github.com/andreaferretti/patty"
+            },
+            {
+              "a": {
+                "r": 0,
+                "v": "0.3.3"
+              },
+              "b": {
+                "r": 0,
+                "v": ""
+              },
+              "isInterval": false
+            }
+          ]
+        ],
+        "hasInstallHooks": false,
+        "srcDir": "src",
+        "version": "0.2.1",
+        "nimVersion": "0.19.4",
+        "v": 52,
+        "status": 0,
+        "err": ""
+      }
+    ]
+  }
+}

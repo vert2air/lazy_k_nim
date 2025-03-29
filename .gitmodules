@@ -1,0 +1,9 @@
+[submodule "_deps/packages"]
+	path = _deps/packages
+	url = https://github.com/nim-lang/packages
+[submodule "_deps/patty"]
+	path = _deps/patty
+	url = https://github.com/andreaferretti/patty
+[submodule "_deps/nimly"]
+	path = _deps/nimly
+	url = https://github.com/loloicci/nimly

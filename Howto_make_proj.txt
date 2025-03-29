@@ -1,0 +1,49 @@
+
+mkdir lazy-k
+cd lazy-k/
+atlas init --deps:_deps
+
+mkdir core
+cd core/
+
+
+cd core/
+nim c core.nim
+./core
+
+参考にしたサイト
+
+・ラムダ計算で代数的データ型を表現する方法
+  https://syamino.hatenadiary.org/entry/20120524/p1
+
+・Lazy K プログラムを書く
+  https://qiita.com/zk_phi/items/acb821d298151a7b96d2
+
+
+nim c -d:release --opt:speed core/foo.nim
+
+nim c -d:release --opt:speed --profiler:on --stackTrace:on core/foo.nim
+
+# デバッガを使う。
+nim c --debuginfo --linedir:on interpreter/lazy.nim
+
+## プロファイリング
+```
+nim c --profier:on --stacktrace:on -d:release --opt:speed interpreter/lazy.nim
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ プロファイル用オプション
+```
+この例だと、runtimeにstackが不足した。
+下記までstack sizeを拡張したが、4 byte出力したところで、
+エラーも無しにプログラムが停止する。
+```
+nim c --profier:on --stacktrace:on -d:nimCallDepthLimit=32_000 -d:release --opt:speed interpreter/lazy.nim
+```
+プログラムの起動は通常通り。
+```
+./interpreter/lazy --max:6 lazyk_code/prime_numbers.lazy
+```
+
+
+testament run tests/dir1/test1.nim
+testament p tests/*
+testament html

@@ -1,0 +1,4 @@
+nimcache/
+testresults/
+testresults.html
+*.exe
