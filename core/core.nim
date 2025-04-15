@@ -519,7 +519,8 @@ proc beta_red*(e_1st: LamExpr,
         of lkApp:
           # Root側でbeta簡約出来なかったのなら、
           # lkAppが返ったところで、Root側の状況は変わらない。
-          # それなら、次の最外最左簡約の最優先候補はこの部分式。
+          # また、subst結果に beta_red は未適用。
+          # 次の最外最左簡約の最優先候補はこの部分式が期待できる。
           e = ret.val
           done_here = true
         else:
@@ -532,10 +533,15 @@ proc beta_red*(e_1st: LamExpr,
       else:
         let app_fun = beta_red(e.fun, debug)
         if app_fun.done:
-          # fun が beta簡約出来たので、このポイントで更に簡約できる可能性あり。
-          # その先で簡約出来なかったとしても、既に簡約しているので、done は true。
-          e = app_fun.val * e.oprd
-          done_here = true
+          if app_fun.val.kind == lkAbst:
+            # fun の簡約で、ラムダ抽象になった。明らかに続けて簡約可能。
+            e = app_fun.val * e.oprd
+            # 既に簡約しているので、done が true なのは記録する。
+            done_here = true
+          else:
+            # 簡約出来たので、一旦return する。
+            result = Reducing(val: app_fun.val * e.oprd)
+            break
         else:
           let app_oprd = beta_red(e.oprd, debug)
           if app_oprd.done:
