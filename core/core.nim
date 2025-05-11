@@ -498,6 +498,8 @@ proc subst*(e, rep: LamExpr, thr: intIx = 1, off: intIx = 0,
   # 入力が、外部変数を参照することはないので、置き換え不要。
   of lkIn:     Reducing(val: e, done: false)
 
+proc has_var(e: LamExpr, thr: intIx): bool
+
 proc beta_red*(e_1st: LamExpr,
                debug: DebugSupport = DebugSupport()): Reducing =
   ## 最外最左でbeta簡約を実行。自明な場合複数回繰り返す。
@@ -550,12 +552,20 @@ proc beta_red*(e_1st: LamExpr,
             result = Reducing(val: e, done: done_here)
           break
     of lkAbst:
-      let app_lexp = beta_red(e.lexp, debug)
-      if app_lexp.done:
-        result = Reducing(val: app_lexp.val.la)
+      if (e.lexp.kind == lkApp and
+          e.lexp.oprd.kind == lkVar and
+          e.lexp.oprd.idx == 1 and
+          not e.lexp.fun.has_var(1)):
+        e = e.lexp.fun.shallow(1).val
+        # eta簡約出来たので、done が true なのは記録する。
+        done_here = true
       else:
-        result = Reducing(val: e, done: done_here)
-      break
+        let app_lexp = beta_red(e.lexp, debug)
+        if app_lexp.done:
+          result = Reducing(val: app_lexp.val.la)
+        else:
+          result = Reducing(val: e, done: done_here)
+        break
     of lkVar, lkName, lkJot, lkIn:
       # 単なる lkIn の出現はそのままキープ。
       result = Reducing(val: e, done: done_here)
