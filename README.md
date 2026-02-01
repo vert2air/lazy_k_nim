@@ -1,5 +1,11 @@
 # Lazy K interpreter and tools for lambda calculus
 
+## Status: Archived / No longer maintained
+このリポジトリはアーカイブとして残していますが、今後のメンテナンス予定はありません。
+nimで書いたアプリのバイナリが、
+ウィルスチェッカーで削除されるようになってしまいました。
+後継は、vert2air/lazy_k_haskell です。
+
 "Let them use AI if they have no Japanese!"
 
 All files are written in UTF-8 code.
